@@ -1,0 +1,14 @@
+D:\kursach\DungeonDice\bin\Debug\net10.0-windows\DungeonDice.exe
+D:\kursach\DungeonDice\bin\Debug\net10.0-windows\DungeonDice.deps.json
+D:\kursach\DungeonDice\bin\Debug\net10.0-windows\DungeonDice.runtimeconfig.json
+D:\kursach\DungeonDice\bin\Debug\net10.0-windows\DungeonDice.dll
+D:\kursach\DungeonDice\bin\Debug\net10.0-windows\DungeonDice.pdb
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.GeneratedMSBuildEditorConfig.editorconfig
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.AssemblyInfoInputs.cache
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.AssemblyInfo.cs
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.csproj.CoreCompileInputs.cache
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.dll
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\refint\DungeonDice.dll
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.pdb
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\DungeonDice.genruntimeconfig.cache
+D:\kursach\DungeonDice\obj\Debug\net10.0-windows\ref\DungeonDice.dll
